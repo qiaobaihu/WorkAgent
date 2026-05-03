@@ -7,7 +7,7 @@ package com.aiwork.helper.controller;
 import com.aiwork.helper.common.Result;
 import com.aiwork.helper.dto.request.AddGroupMembersRequest;
 import com.aiwork.helper.dto.request.CreateGroupRequest;
-import com.aiwork.helper.dto.response.GroupResponse;
+// import com.aiwork.helper.dto.response.GroupResponse;
 import com.aiwork.helper.security.SecurityUtils;
 import com.aiwork.helper.service.GroupService;
 import jakarta.validation.Valid;
